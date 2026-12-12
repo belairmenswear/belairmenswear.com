@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>Bel Air Menswear & Big and Tall | Eastpointe, Michigan</title>
+<meta name="description" content="Big and tall menswear with standout style. Visit Bel Air Menswear & Big and Tall on Gratiot Avenue in Eastpointe, Michigan.">
+<style>
+:root{--ink:#111;--cream:#f4f0e9;--gold:#c8a66a;--muted:#777;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}.topline{background:#101010;color:#e8e0d2;text-align:center;padding:10px 16px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+header{height:78px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;background:#f8f5ef;position:sticky;top:0;z-index:5;border-bottom:1px solid #ddd5c9}
+.logo{font-family:Georgia,serif;font-size:22px;letter-spacing:1px;font-weight:bold}.logo span{display:block;font:10px Arial;letter-spacing:3px;margin-top:4px;color:#77684f}
+nav{display:flex;gap:28px}nav a{text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:1.5px;font-weight:bold}
+nav a:hover,.gold{color:#9c7740}.menu{display:none}
+.hero{min-height:610px;background:#171717;display:grid;grid-template-columns:1fr 1fr;color:#fff;overflow:hidden}
+.hero-copy{padding:0;display:block;min-height:610px;overflow:hidden;background:#171717}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:bold}
+h1{font:clamp(46px,6vw,78px)/.98 Georgia,serif;margin:22px 0;max-width:620px;letter-spacing:-2px}
+.hero p{font-size:16px;line-height:1.8;color:#d1ccc5;max-width:470px}
+.btn{display:inline-block;margin-top:25px;background:var(--gold);color:#111;padding:16px 25px;text-decoration:none;text-transform:uppercase;font-size:11px;letter-spacing:1.8px;font-weight:bold;transition:.2s}
+.btn:hover{background:#e1c28d;transform:translateY(-2px)}
+.hero-store-image{display:block;width:100%;height:610px;object-fit:cover;object-position:center}.hero-image{min-height:610px;background:linear-gradient(90deg,#171717 0%,transparent 25%),url('https://makobiusa.com/cdn/shop/files/DSC00473_1400x.jpg?v=1763408656') center 30%/cover no-repeat}
+.strip{background:var(--gold);padding:18px 5vw;display:flex;justify-content:center;gap:55px;flex-wrap:wrap;text-transform:uppercase;font-size:10px;letter-spacing:2px;font-weight:bold}
+section{padding:92px 7vw}.section-head{text-align:center;max-width:680px;margin:0 auto 48px}.section-head h2{font:clamp(34px,4vw,52px) Georgia,serif;margin:13px 0}.section-head p{color:#6f6a62;line-height:1.7}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{height:390px;position:relative;overflow:hidden;background:#222;color:#fff}
+.category img{width:100%;height:100%;object-fit:cover;transition:transform .5s;opacity:.82}.category:hover img{transform:scale(1.05)}
+.category:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.cat-label{position:absolute;z-index:1;bottom:28px;left:26px}.cat-label small{color:#e0c28e;letter-spacing:2px;text-transform:uppercase;font-size:10px}.cat-label h3{font:30px Georgia,serif;margin:8px 0}
+.brands{background:#e9e3d9}.brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.brand-card{background:#f8f5ef;display:grid;grid-template-columns:1fr;min-height:0;overflow:hidden}.brand-card img{width:100%;height:300px;min-height:300px;object-fit:cover}.brand-copy{padding:35px 26px;display:flex;flex-direction:column;justify-content:center}.brand-copy h3{font:32px Georgia,serif;margin:12px 0}.brand-copy p{font-size:13px;line-height:1.7;color:#6d675f}.brand-copy a{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:bold;margin-top:15px;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:7px;align-self:flex-start}
+.statement{background:#171717;color:white;text-align:center;padding:85px 7vw}.statement h2{font:clamp(35px,5vw,58px) Georgia,serif;max-width:800px;margin:18px auto}.statement p{color:#c8c1b7;max-width:600px;line-height:1.8;margin:0 auto}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.visit h2{font:48px Georgia,serif;margin:12px 0 25px}.details{display:grid;gap:20px}.detail{border-bottom:1px solid #d4ccbf;padding-bottom:17px}.detail b{display:block;text-transform:uppercase;font-size:10px;letter-spacing:2px;color:#9c7740;margin-bottom:7px}.detail span,.detail a{font-size:15px;line-height:1.6;text-decoration:none}.map{width:100%;height:390px;border:0;filter:grayscale(1)}
+footer{background:#101010;color:#eee;padding:35px 7vw;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footlogo{font:24px Georgia,serif}.footnote{font-size:11px;color:#aaa;line-height:1.6}
+@media(max-width:850px){.hero-copy{min-height:430px}.hero-store-image{height:430px}.brand-grid{grid-template-columns:1fr}.brand-card{grid-template-columns:1fr 1fr;min-height:340px}.brand-card img{height:100%;min-height:340px}nav{display:none}.menu{display:block;text-transform:uppercase;letter-spacing:1px;font-size:11px}.hero{grid-template-columns:1fr}.hero-copy{padding:75px 8vw 55px}.hero-image{min-height:430px;background-position:center 25%}.categories{grid-template-columns:1fr 1fr}.brand-grid{grid-template-columns:1fr}.visit{grid-template-columns:1fr;gap:35px}}
+@media(max-width:560px){.hero-copy{min-height:350px}.hero-store-image{height:350px}header{height:68px;padding:0 5vw}.logo{font-size:18px}.hero{min-height:0}.hero-copy{padding:65px 7vw 50px}h1{font-size:49px}.hero-image{min-height:350px}.strip{gap:15px 25px;font-size:9px}.section{padding:65px 6vw}section{padding:68px 6vw}.categories{grid-template-columns:1fr}.category{height:350px}.brand-card{grid-template-columns:1fr}.brand-card img{height:300px;min-height:0;order:0}.brand-copy{padding:28px}.visit h2{font-size:40px}.map{height:320px}}
+</style>
+</head>
+<body>
+<div class="topline">Eastpointe, Michigan · Style that fits. Confidence that shows.</div>
+<header>
+  <a class="logo" href="#home" style="text-decoration:none">BEL AIR<span>MENSWEAR & BIG AND TALL</span></a>
+  <nav><a href="#collections">Collections</a><a href="#brands">Featured brands</a><a href="#about">Our approach</a><a href="#visit">Visit us</a></nav>
+  <a class="menu" href="#visit">Visit the store ↓</a>
+</header>
+<main>
+<section class="hero" id="home" style="padding:0">
+  <div class="hero-copy"><img class="hero-store-image" src="bel-air-storefront.webp" alt="Bel Air Menswear Big & Tall storefront in Michigan"></div>
+  <div class="hero-image" role="img" aria-label="Menswear street-style fashion showcase"></div>
+</section>
+<div class="strip"><span>Big & tall menswear</span><span>Streetwear energy</span><span>Everyday confidence</span><span>Eastpointe, Michigan</span></div>
+
+<section id="collections">
+  <div class="section-head"><div class="eyebrow">Find your look</div><h2>Built around your style</h2><p>From everyday rotation pieces to a standout fit for your next night out, explore the looks Bel Air is all about.</p></div>
+  <div class="categories">
+    <article class="category"><img src="https://makobiusa.com/cdn/shop/files/M3500SETNVY3.jpg?v=1767125551" alt="Coordinated modern tracksuit look"><div class="cat-label"><small>01 / Off-duty</small><h3>Sets & streetwear</h3></div></article>
+    <article class="category"><img src="https://jordancraig.com/cdn/shop/products/SPARTA-BLUE-MODEL4_c693231e-817b-434e-9f6c-96e9535c5e10.jpg?v=1698670229&width=1000" alt="Denim jacket and jeans outfit"><div class="cat-label"><small>02 / Everyday</small><h3>Denim & layers</h3></div></article>
+    <article class="category"><img src="https://makobiusa.com/cdn/shop/files/M863BLUE.jpg?v=1709933822" alt="Light blue patterned button down shirt"><div class="cat-label"><small>03 / Standout</small><h3>Shirts & statement looks</h3></div></article>
+  </div>
+</section>
+
+<section class="brands" id="brands">
+  <div class="section-head"><div class="eyebrow">The style lineup</div><h2>Featured brand inspiration</h2><p>A look at the kind of bold, modern menswear that inspires this showcase. Ask in-store about current brands, styles, and available sizes.</p></div>
+  <div class="brand-grid">
+    <article class="brand-card">
+      <img src="https://makobiusa.com/cdn/shop/files/DSC00759_1400x.jpg?v=1764982670" alt="Makobi streetwear looks">
+      <div class="brand-copy"><div class="eyebrow">Featured label</div><h3>MAKOBI</h3><p>Graphic details, coordinated sets, and confident streetwear energy.</p><a href="https://makobiusa.com/collections/big-and-tall" target="_blank" rel="noopener">Explore Makobi styles ↗</a></div>
+    </article>
+    <article class="brand-card">
+      <img src="https://jordancraig.com/cdn/shop/products/SPARTA-BLUE-MODEL4_c693231e-817b-434e-9f6c-96e9535c5e10.jpg?v=1698670229&width=1000" alt="Jordan Craig denim streetwear look">
+      <div class="brand-copy"><div class="eyebrow">Featured label</div><h3>JORDAN CRAIG</h3><p>Modern denim, layered looks, and street-inspired pieces.</p><a href="https://jordancraig.com/collections/men" target="_blank" rel="noopener">Explore Jordan Craig ↗</a></div>
+    </article>
+    <article class="brand-card">
+      <img src="https://atiziano.com/cdn/shop/files/12_7f02e25f-dda3-4f6e-bec8-420ec15d4001.jpg?v=1738253129&width=1400" alt="A.Tiziano model wearing a textured bomber jacket and graphic tee">
+      <div class="brand-copy"><div class="eyebrow">Featured label</div><h3>A.TIZIANO</h3><p>Premium urban streetwear, statement graphics, textured jackets, and denim. The brand's online size range includes extended sizes up to 6X; ask Bel Air about current in-store availability.</p><a href="https://atiziano.com/collections/mens" target="_blank" rel="noopener">Explore A.Tiziano ↗</a></div>
+    </article>
+  </div>
+  <p style="text-align:center;font-size:11px;color:#746d62;margin:28px auto 0;max-width:700px;line-height:1.6">Brand names and product photography are used here as style showcases. They do not confirm current in-store inventory, sizes, or brand authorization.</p>
+</section>
+
+<section class="statement" id="about">
+  <div class="eyebrow">The Bel Air difference</div>
+  <h2>Your size shouldn't limit your style.</h2>
+  <p>Bel Air Menswear & Big and Tall is here for men who want options, personality, and a fit that feels right. Stop by, browse the looks, and find something that feels like you.</p>
+</section>
+
+<section id="visit">
+  <div class="visit">
+    <div>
+      <div class="eyebrow">Come through</div>
+      <h2>Find us on Gratiot.</h2>
+      <div class="details">
+        <div class="detail"><b>Address</b><span>22331 Gratiot Ave<br>Eastpointe, MI 48021</span></div>
+        <div class="detail"><b>Call the store</b><a href="tel:+15867784553">(586) 778-4553</a></div>
+        <div class="detail"><b>Store hours</b><span>Call ahead for current hours.</span></div>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=22331+Gratiot+Ave+Eastpointe+MI+48021" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <iframe class="map" title="Map to Bel Air Menswear and Big and Tall" loading="lazy" src="https://maps.google.com/maps?q=22331%20Gratiot%20Ave%2C%20Eastpointe%2C%20MI%2048021&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</section>
+</main>
+<footer><div class="footlogo">BEL AIR</div><div class="footnote">MENSWEAR & BIG AND TALL<br>22331 Gratiot Ave · Eastpointe, MI 48021 · (586) 778-4553</div><div class="footnote">© 2026 Bel Air Menswear. All rights reserved.</div></footer>
+</body>
+</html>
